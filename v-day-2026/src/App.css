@@ -1,0 +1,58 @@
+main{
+  width: 800px;
+  height: 500px;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: center;
+  background-color: white;
+  border-radius: 25px;
+  position: relative;
+}
+
+#icon{
+  padding: 10px;;
+  height: 100px;
+  width: 100px;
+}
+
+#name{
+  padding-top: 50px;
+}
+
+.buttons{
+  padding-top: 50px;
+  display: flex;
+  gap: 100px;
+}
+
+button{
+  background-color: #ff4d7a;
+  color: white;
+  border: none;
+  padding: 16px 30px;
+  border-radius: 999px;
+  font-size: 20px;
+  cursor: pointer;
+  transition: transform 0.15s ease,
+    box-shadow 0.15s ease;
+
+  min-width: 120px;
+  height: 50px;
+}
+
+.yesBtn:hover{
+  transform: scale(1.05);
+  box-shadow: 0 4px 12px
+  rgba(0,0,0,0.15);
+}
+
+#gif{
+  height: 250px;
+  width: 300px;
+}
+
+
+.noBtn {
+  transition: top 0.2s ease, left 0.2s ease;
+}
